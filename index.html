@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="projekt.css">
+</head>
+<body>
+
+    <main class="main-container">
+
+
+        <section class="basic-info">
+            <h2 class="basic-info-item">Basic Info</h2>
+            <article class="basic-info-item">
+                <label class="name-item">Name:</label>
+                <input type="text" class="text-item form-control">
+            </article>
+            <article class="basic-info-item">
+                <label class="email-item">Email Addres:</label>
+                <input type="text" class="text-item form-control">
+            </article>
+            <article class="basic-info-item">
+                <label class="job-item">Job Role</label>
+                <select name="teste" id="" class="form-control">
+                    <option value="size">internship</option>
+                    <option value="size">assistent</option>
+                    <option value="size">manager</option>
+                </select>
+            </article>
+
+
+
+
+        </section>
+
+
+        <section class="T-Shirt-info">
+            <h2>T-Shirt-info</h2>
+
+            <div class="randul">
+                <div class="size-container-div"> <label for="size">Size:</label>
+                    <select name="variante" id="size">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+
+                    </select>
+                </div>
+                <div class="design-container"><label for="design">Alege design:</label>
+                    <select name="design" id="design">
+                        <option value="design1">design1</option>
+                        <option value="design2">design2</option>
+                        <option value="design3">design3</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="color-container">
+                <label for="color">Color:</label>
+                <select name="color" id="color">
+                    <option value="sel">Select a color</option>
+                    <option value="var1">Var 1</option>
+                    <option value="var2">Var 2</option>
+                    <option value="var3">Var 3</option>
+                </select>
+            </div>
+            <div class="other-job-container"> <label for="job"> </label>
+                <input type="text" class="form-control" placeholder="Other job role?">
+            </div>
+
+
+        </section>
+        <section class="activity-container">
+            <div class="activity-item">
+                <label>
+                    <input type="checkbox">
+                    Main Conference
+                </label>
+                <span>$200</span>
+            </div>
+            <div class="activity">
+                <label>
+                    <input type="checkbox">
+                    <div class="text">
+                        JavaScript Libraries Workshop
+                        <small>Tuesday 9am-12pm</small>
+                    </div>
+
+                </label>
+                <span>$100</span>
+            </div>
+
+            <div class="activity">
+                <label>
+                    <input type="checkbox">
+                    <div class="text"> Node.js Workshop
+                        <small>Tuesday 1pm-4pm</small>
+                    </div>
+
+                </label>
+                <span>$100</span>
+            </div>
+
+            <div class="activity">
+                <label>
+                    <input type="checkbox">
+                    <div class="text">JavaScript Frameworks Workshop
+                        <small>Tuesday 9am-12pm</small>
+                    </div>
+
+                </label>
+                <span>$100</span>
+            </div>
+
+            <div class="activity">
+                <label>
+                    <input type="checkbox">
+                    <div class="text"> Build tools Workshop
+                        <small>Tuesday 1pm-4pm</small>
+                    </div>
+
+                </label>
+                <span>$100</span>
+            </div>
+
+            <div class="activity">
+                <label>
+                    <input type="checkbox">
+                    <div class="text">npm Workshop
+                        <small>Wednesday 9am-12pm</small>
+                    </div>
+
+                </label>
+                <span>$100</span>
+            </div>
+
+            <div class="activity">
+                <label>
+                    <input type="checkbox">
+                    <div class="text">Express Workshop
+                        <small>Wednesday 1pm-4pm</small>
+                    </div>
+
+                </label>
+                <span>$100</span>
+            </div>
+        </section>
+
+        <section class="payment-info">
+            <h2>Payment Info</h2>
+            <div class="payment-info-item">
+                <div class="payment-item"><label for="payment">I'm going to pay with:</label></div>
+                <select name="plata" id="payment">
+                    <option value="option1">Select Payment Method</option>
+                    <option value="option2">Credit Card</option>
+                    <option value="option3">Paypal</option>
+                    <option value="option4">Bitcoin</option>
+
+                </select>
+
+                <div class="card-nr">
+                    <label for="card">Card Number: *</label>
+                    <input type="text" id="card">
+                </div>
+            </div>
+
+
+
+            <div class="container-with-4">
+
+                <div class="container-item">
+                    <label>Expiration Date:</label>
+                    <select>
+                        <option>Select Date</option>
+                    </select>
+                </div>
+
+                <div class="container-item">
+                    <label>Expiration Year:</label>
+                    <select>
+                        <option>Select Year</option>
+                    </select>
+                </div>
+
+                <div class="container-item">
+                    <label>Zip Code: *</label>
+                    <input type="text">
+                </div>
+
+                <div class="container-item">
+                    <label>CVV: *</label>
+                    <input type="text">
+                </div>
+
+            </div>
+            <div class="paypal-box">
+                <h3>PayPal</h3>
+                <p>
+                    If you selected the PayPal option we'll take you to Paypal's site
+                    to set up your billing information, when you click "Register" below.
+                </p>
+            </div>
+            <div class="bitcoin-box">
+                <h3>Bitcoin</h3>
+                <p>
+                    If you selected the Bitcoin option we'll take you to the Coinbase site
+                    to set up your billing information. Due to the nature of exchanging Bitcoin,
+                    all Bitcoin transactions will be final.
+                </p>
+            </div>
+            <button type="submit" class="register-btn">Register</button>
+
+
+        </section>
+    </main>
+
+
+
+</body>
+
+</html>

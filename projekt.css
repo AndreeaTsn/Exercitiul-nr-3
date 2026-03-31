@@ -1,0 +1,290 @@
+* {
+    box-sizing: border-box;
+}
+
+input,
+label,
+select {
+    display: block;
+}
+
+.container-info {
+    border: 2px solid green;
+}
+
+.container-title-info {
+    border: solid 2px violet;
+    display: flex;
+    flex-direction: row;
+}
+
+.title-item {
+    border: 2px solid red;
+    width: 100%;
+}
+
+.container-row1 {
+    border: 2px solid blue;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.row1-item {
+
+    margin-right: 10%;
+    border: 2px solid red;
+    flex-direction: row;
+
+
+}
+
+.container-article-name {
+    width: 80%;
+    width: 300px;
+    min-width: 30%;
+    width: 60%;
+    max-width: 600px;
+}
+
+.name-item {
+    width: 70%;
+    margin-left: 10%;
+
+}
+
+.container-size {
+    width: 25%;
+    margin-left: 12%;
+}
+
+.container-design {
+    width: 40%;
+    margin-left: 5%;
+}
+
+.basic-info {
+    border: solid 2px black;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    justify-items: flex-start;
+}
+
+.basic-info-item {
+    border: solid 2px yellow;
+
+    margin-left: 0%;
+
+}
+
+.name-item {
+    margin-left: 0%;
+}
+
+.text-item {
+    width: 100%;
+    height: 40px;
+}
+
+.name-item {
+    width: 100%;
+}
+
+.T-Shirt-info {
+    border: solid 2px blue;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.T-Shirt-info h2 {
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+.size-container-div {
+    border: solid 2px red;
+
+    width: 30%;
+    margin-left: 30px;
+
+}
+
+.design-container {
+    border: 2px solid yellow;
+    width: 50%;
+
+}
+
+
+
+
+.randul {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.color-container {
+    margin-top: 10px;
+}
+
+.form-control {
+    width: 80%;
+    height: 45px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    background-color: white;
+    margin-right: 0%;
+
+}
+
+.basic-info-item {
+    margin-bottom: 15px;
+}
+
+.basic-info-item label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.basic-info,
+.T-Shirt-info {
+    flex: 1;
+}
+
+.main-container {
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+}
+
+
+
+.text-item,
+.form-control {
+    width: 80%;
+}
+
+.T-Shirt-info select {
+    width: 70%;
+    height: 45px;
+    font-size: 16px;
+    padding: 8px;
+}
+
+.other-job-container {
+    margin-top: 50px;
+}
+
+.color-container {
+    margin-left: 30px;
+}
+
+.activity-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.activity {
+    border: 2px solid pink;
+
+    width: 48%;
+}
+
+.main-container {
+    flex-wrap: wrap;
+}
+
+.activity-item {
+    width: 100%;
+}
+
+.activity,
+.activity-item {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 6px;
+    background-color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.activity small {
+    color: gray;
+    margin-top: 5px;
+}
+
+
+
+.label-flex {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+}
+
+.activity {
+    width: calc(50% - 7.5px);
+}
+
+.payment-info {
+    border: 4px solid rgb(183, 18, 62);
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.card-nr {
+    border: 2px solid black;
+}
+
+.container-with-4 {
+    border: 2px solid blueviolet;
+    width: 50%;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: flex-start;
+    display: flex;
+}
+
+.container-item {
+    border: solid 2px greenyellow;
+    width: 50%;
+}
+
+.payment-info-item {
+    border: 4px solid goldenrod;
+    width: 50%;
+}
+
+.payment-info h2 {
+    width: 100%;
+}
+
+.register-btn {
+    background-color: #e84a78;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+}
